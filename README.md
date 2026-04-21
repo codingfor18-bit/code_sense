@@ -1,2 +1,2 @@
 # code_sense
-ps related bit
+playstation sales machine
